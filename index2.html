@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline-block</title>
+    <style>
+        body{
+            font-family: helvetica;
+            font-size: x-large;
+            text-align: center;
+        }
+        img{
+            width: 220px;
+            margin: 10px;
+            border-radius: 10px;
+            border: 2px solid black;
+        }
+        li{
+            display: inline-block;
+            padding: 10px;
+        }
+        a{
+            text-align: center;
+            background-color: rgb(238, 204, 159);
+            margin: 5px;
+            border-radius: 10px;
+            transition: all 0.45s;
+            padding: 15px;
+            text-decoration: none;
+            color: black;
+        }
+        a:hover{
+            background-color: rgb(204, 170, 125);
+            padding-right: 30px;
+            padding-left: 30px;
+        }
+    </style>
+</head>
+<body> 
+    <div style="margin: 50px;">
+        <h1 style="display: inline-block;">Chinczek</h1>
+        <img style="display: inline-block;" src="obraz.jpg">
+    </div> 
+    <div style="margin: 50px;">
+        <ul>
+            <li>aha</li>
+            <li>aha2</li>
+            <li>aha3</li>
+        </ul>
+    </div>
+    <div style="margin: 50px;">
+        <div style="display: inline-block;">
+            <img src="obraz.jpg">
+        </div>
+        <div style="display: inline-block;">
+            <img src="obraz.jpg">
+        </div>
+    </div>
+    <div>
+        <a href="index.html">Powrót</a>
+    </div>
+</body>
+</html>

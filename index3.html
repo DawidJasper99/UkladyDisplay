@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        body{
+            font-family: helvetica;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+        }
+        img{
+            width: 220px;
+            margin: 10px;
+            border-radius: 10px;
+            border: 2px solid black;
+        }
+        li{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+        div{
+            margin: 7px;
+        }
+        a{
+            text-align: center;
+            background-color: rgb(238, 204, 159);
+            margin: 5px;
+            border-radius: 10px;
+            transition: all 0.45s;
+            padding: 15px;
+            text-decoration: none;
+            color: black;
+        }
+        a:hover{
+            background-color: rgb(204, 170, 125);
+            padding-right: 30px;
+            padding-left: 30px;
+        }
+    </style>
+</head>
+<body> 
+    <div style="display: flex; place-items: center;">
+        <h1>Chinczek</h1>
+        <img src="obraz.jpg">
+    </div>
+    <div>
+        <ul style="display: flex;">
+            <li>aha</li>
+            <li>aha2</li>
+            <li>aha3</li>
+        </ul>
+    </div>
+    <div style="display: flex;">
+        <div>
+            <img src="obraz.jpg">
+        </div>
+        <div>
+            <img src="obraz.jpg">
+        </div>
+    </div>
+    <div>
+        <a href="index.html">Powrót</a>
+    </div>
+</body>
+</html>
